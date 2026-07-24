@@ -1,0 +1,55 @@
+{
+  "kind": "singleType",
+  "collectionName": "hero",
+  "info": {
+    "singularName": "hero",
+    "pluralName": "heroes",
+    "displayName": "Hero",
+    "description": "Main hero section content"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "required": true
+    },
+    "headingLine1": {
+      "type": "string",
+      "required": true
+    },
+    "headingHighlight1": {
+      "type": "string",
+      "required": true
+    },
+    "headingLine2": {
+      "type": "string",
+      "required": true
+    },
+    "headingHighlight2": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text",
+      "required": true
+    },
+    "tags": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.icon-label"
+    },
+    "trustItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.icon-label"
+    },
+    "accreditationBadges": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.icon-label"
+    }
+  }
+}

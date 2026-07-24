@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_icon_labels",
+  "info": {
+    "displayName": "Icon Label",
+    "icon": "tag"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

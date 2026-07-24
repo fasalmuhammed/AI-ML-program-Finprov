@@ -1,0 +1,48 @@
+{
+  "kind": "singleType",
+  "collectionName": "final_cta",
+  "info": {
+    "singularName": "final-cta",
+    "pluralName": "final-ctas",
+    "displayName": "Final CTA",
+    "description": "Bottom-of-page final call to action + form"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "headingHighlight": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "formTitle": {
+      "type": "string",
+      "required": true
+    },
+    "formSubtitle": {
+      "type": "string"
+    },
+    "locationOptions": {
+      "type": "json",
+      "required": true
+    },
+    "submitButtonText": {
+      "type": "string",
+      "required": true
+    },
+    "noteText": {
+      "type": "string"
+    }
+  }
+}

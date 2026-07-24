@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "curriculum_modules",
+  "info": {
+    "singularName": "curriculum-module",
+    "pluralName": "curriculum-modules",
+    "displayName": "Curriculum Module",
+    "description": "Syllabus accordion modules"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "moduleNumber": {
+      "type": "integer",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "durationLabel": {
+      "type": "string",
+      "required": true
+    },
+    "topics": {
+      "type": "json",
+      "required": true
+    },
+    "order": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

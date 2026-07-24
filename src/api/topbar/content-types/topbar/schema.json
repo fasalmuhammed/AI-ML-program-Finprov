@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "topbar",
+  "info": {
+    "singularName": "topbar",
+    "pluralName": "topbars",
+    "displayName": "Topbar",
+    "description": "Top announcement strip with countdown"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "announcementText": {
+      "type": "string",
+      "required": true
+    },
+    "highlightWord": {
+      "type": "string"
+    },
+    "countdownHours": {
+      "type": "integer",
+      "default": 23
+    },
+    "countdownMinutes": {
+      "type": "integer",
+      "default": 47
+    },
+    "countdownSeconds": {
+      "type": "integer",
+      "default": 32
+    }
+  }
+}

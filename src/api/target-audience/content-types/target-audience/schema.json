@@ -1,0 +1,34 @@
+{
+  "kind": "singleType",
+  "collectionName": "target_audience",
+  "info": {
+    "singularName": "target-audience",
+    "pluralName": "target-audiences",
+    "displayName": "Target Audience",
+    "description": "Who this program is for + salary potential"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "audienceItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.title-description"
+    },
+    "salaryTiers": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.salary-tier"
+    }
+  }
+}

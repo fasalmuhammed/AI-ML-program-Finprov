@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "project_milestones",
+  "info": {
+    "singularName": "project-milestone",
+    "pluralName": "project-milestones",
+    "displayName": "Project Milestone",
+    "description": "Hands-on project milestones shown beside the curriculum"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "badgeLabel": {
+      "type": "string",
+      "required": true
+    },
+    "badgeColor": {
+      "type": "string",
+      "default": "var(--accent)"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "order": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

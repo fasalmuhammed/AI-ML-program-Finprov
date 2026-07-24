@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_salary_tiers",
+  "info": {
+    "displayName": "Salary Tier",
+    "icon": "money-bill"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "amount": {
+      "type": "string",
+      "required": true
+    },
+    "range": {
+      "type": "string"
+    }
+  }
+}

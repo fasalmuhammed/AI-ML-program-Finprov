@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "exit_popup",
+  "info": {
+    "singularName": "exit-popup",
+    "pluralName": "exit-popups",
+    "displayName": "Exit Popup",
+    "description": "Exit-intent discount popup"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "noteText": {
+      "type": "string"
+    }
+  }
+}

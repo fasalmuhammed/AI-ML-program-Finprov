@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "urgency_bar",
+  "info": {
+    "singularName": "urgency-bar",
+    "pluralName": "urgency-bars",
+    "displayName": "Urgency Bar",
+    "description": "Red seats-left urgency strip under the nav"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "messageText": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

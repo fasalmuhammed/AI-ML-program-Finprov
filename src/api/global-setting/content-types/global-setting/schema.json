@@ -1,0 +1,42 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_setting",
+  "info": {
+    "singularName": "global-setting",
+    "pluralName": "global-settings",
+    "displayName": "Global Setting",
+    "description": "Site-wide values reused across many sections (contact info, logo, footer)"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "whatsappNumber": {
+      "type": "string",
+      "required": true
+    },
+    "whatsappMessage": {
+      "type": "text",
+      "required": true
+    },
+    "phoneNumber": {
+      "type": "string",
+      "required": true
+    },
+    "websiteUrl": {
+      "type": "string"
+    },
+    "footerTagline": {
+      "type": "string"
+    },
+    "copyrightText": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

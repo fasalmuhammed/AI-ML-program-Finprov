@@ -1,0 +1,34 @@
+{
+  "kind": "singleType",
+  "collectionName": "hero_form",
+  "info": {
+    "singularName": "hero-form",
+    "pluralName": "hero-forms",
+    "displayName": "Hero Form",
+    "description": "Hero enquiry form copy"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "formTitle": {
+      "type": "string",
+      "required": true
+    },
+    "formSubtitle": {
+      "type": "string"
+    },
+    "modeOptions": {
+      "type": "json",
+      "required": true
+    },
+    "submitButtonText": {
+      "type": "string",
+      "required": true
+    },
+    "noteText": {
+      "type": "string"
+    }
+  }
+}
